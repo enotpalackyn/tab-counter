@@ -2,11 +2,8 @@
 {
   "manifest_version": 3,
   "name": "Tab Counter",
-  "version": "0.3.0",
-  "description": "Counts open tabs and warns when there are too many.",
-  "permissions": [
-    "notifications"
-  ],
+  "version": "0.3.1",
+  "description": "Counts open tabs across all browser windows.",
   "background": {
     "scripts": [
       "background.js"
@@ -17,8 +14,14 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "tab-counter@example.local",
-      "strict_min_version": "128.0"
+      "id": "tab-counter@enotpalackyn",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
     }
   }
 }
